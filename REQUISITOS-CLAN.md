@@ -1,0 +1,35 @@
+                                       # COMBAT ARMS SETTINGS:
+
+
+                    
+ 
+                                  SEJAM TODOS BEM VINDOS AO CLAN .
+
+
+
+              CARGOS SERAM DECIDIDOS COM O CONSELHO - MASTER'S e MEMBROS. - DIA MARCAR
+
+                          CF E TS3 INCLUIDO OBRIGALMENTE PELO TREINAMENTO
+
+
+                                
+                                            ADVERTENCIAS
+
+   1 - RECUSAO DA PRIMEIRA CF  - SEM DAR EXPLICACAO - BANIMENTO - 15 DIAS PARA VOLTAR
+
+   2 - 4 DIAS SEM LOGAR - SERA BANIDO - 30 DIAS PARA VOLTAR
+
+   3 - USO DE PROGAMAS ILEGAIS - BANIMENTO IMEDIATO - DIREITO A SUSPENSAO PERMANENTE
+
+   4 - RESPEITO A TODOS MEMBROS E ADM DO CLAN QUANDO FOREM CF e CASUALMENTE
+
+   5 - RACISMO e BULLYING - BANIMENTO PERMANENTEMENTE
+
+
+
+
+OBS : Qualquer duvida ou reclamações - STAFF .
+
+ 
+ 
+ Obrigado.
